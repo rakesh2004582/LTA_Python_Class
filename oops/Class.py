@@ -6,7 +6,7 @@
 
 # Constructor -> Constructor is a special method that is used to initialize the object of a class. it called automatically when an object is created . 
 
-#Slef -> self is a referenec to the current instance of the class. it is used to access the attribute and methods of the class in python . 
+#Self -> self is a referenec to the current instance of the class. it is used to access the attribute and methods of the class in python . 
 
  
 

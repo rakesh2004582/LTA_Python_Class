@@ -26,6 +26,7 @@ class Bank:
         print("Check balance in Bank")
 
 class ATM(Bank):
+
     def withdraw(self,balance,pin):
         print("Withdraw from ATM")
 

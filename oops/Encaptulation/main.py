@@ -15,6 +15,8 @@ class Bank:
         return self.__name
     @name.setter
     def name(self, name):# this is the setter method for the private data member __name
+        if len(name)<=3:
+            raise Exception("Your name is not valid . please check")
         self.__name = name
 
 #
