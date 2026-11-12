@@ -13,7 +13,7 @@ class Bank:
     def display(self):
         print(f"Name: {self.form.name}")
         print(f"Account Number: {self.form.account_number}")
-
+        
     def withdraw(self,balance):
         global mybalance
         mybalance-=balance
