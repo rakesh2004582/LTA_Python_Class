@@ -1,0 +1,10 @@
+[
+    {
+        "username": "admin",
+        "name": "Aditya Shakya",
+        "email_id": "adityashakya0721@gmail.com",
+        "phone_no": "9627209265",
+        "password": "abc123",
+        "token": "adminabc123"
+    }
+]
